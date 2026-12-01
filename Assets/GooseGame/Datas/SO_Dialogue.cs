@@ -35,6 +35,7 @@ public class SO_Dialogue : ScriptableObject
     public Dialogues[] dialogues;
 
 
+
     //Toute cette partie de dictionnaire copie les données sérializé pour récupérer plus facilement l'ID dans le reader.
 
 

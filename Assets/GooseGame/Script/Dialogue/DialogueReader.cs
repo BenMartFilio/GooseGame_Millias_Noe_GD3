@@ -18,8 +18,20 @@ public class DialogueReader : MonoBehaviour
     }
 
 
-    private void DialogueDivider(int dialogueID)
+    private void DialogueDivider(uint dialogueID)
     {
-       // DialogueLine line = dialoguesRef.TryGetDialogue(dialogueID);  à finir
+        string completeText = "";
+        DialogueLine line = dialoguesRef.dialoguesDictionary[dialogueID];
+        foreach (DialogueText raw in line.text)
+        {
+            if (raw.isImage)
+            {
+                completeText = "<sprite = 0>";
+            }
+            else
+            {
+                completeText = completeText + raw.textOrBalise;
+            }
+        }
     }
 }
