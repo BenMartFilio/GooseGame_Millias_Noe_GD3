@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b34792d4a2eba514f9ffd09d78871e96, type: 3}
+  m_Name: SO_Dialogues
+  m_EditorClassIdentifier: Assembly-CSharp::SO_Dialogue
+  dialogues:
+  - ID: 1
+    Name: Test
+    text:
+    - isImage: 0
+      textOrBalise: 'Oui salut '
+    - isImage: 1
+      textOrBalise: Image1
+    - isImage: 0
+      textOrBalise: ' c''est sympa'
+    choice: []
+    nextID: 0
+    eventPostDiagID: 0
+    eventDuringDiagID: 0
